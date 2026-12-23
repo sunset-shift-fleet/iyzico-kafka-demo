@@ -2,11 +2,9 @@ package org.erhanmutlu.payment.consumer;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
-import org.springframework.boot.autoconfigure.kafka.KafkaAutoConfiguration;
 import org.springframework.context.annotation.ComponentScan;
 
-// Kafka beans are defined in KafkaConsumerConfig; Boot 2.5 Kafka auto-config needs spring-kafka 2.7+
-@SpringBootApplication(exclude = KafkaAutoConfiguration.class)
+@SpringBootApplication
 @ComponentScan
 public class PaymentConsumerApplication {
 

@@ -30,9 +30,6 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
         <java.version>17</java.version>
-        <spring-kafka.version>2.2.0.RELEASE</spring-kafka.version>
-        <!-- keep the kafka-clients line that spring-kafka 2.2.0 was built against (Boot 2.5.5 would manage 2.7.1) -->
-        <kafka.version>2.0.0</kafka.version>
     </properties>
 
     <dependencies>
